@@ -1,0 +1,32 @@
+[
+    {
+        "model": "VGG16",
+        "accuracy": 0.8383,
+        "loss": 0.575,
+        "precision": 0.843,
+        "recall": 0.8383,
+        "f1_score": 0.8387,
+        "training_time": "7234.83 sec",
+        "model_size": "512.33 MB"
+    },
+    {
+        "model": "ResNet18",
+        "accuracy": 0.8369,
+        "loss": 0.6009,
+        "precision": 0.8417,
+        "recall": 0.8369,
+        "f1_score": 0.8371,
+        "training_time": "1636.66 sec",
+        "model_size": "42.73 MB"
+    },
+    {
+        "model": "AlexNet",
+        "accuracy": 0.8556,
+        "loss": 0.4493,
+        "precision": 0.8636,
+        "recall": 0.8556,
+        "f1_score": 0.8513,
+        "training_time": "14046.99 sec",
+        "model_size": "217.61 MB"
+    }
+]
